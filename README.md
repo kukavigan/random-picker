@@ -1,0 +1,10 @@
+# Random Picker 🎲
+
+Random Picker is a modern, interactive React app that lets you pick a friend **fairly and randomly** with a single click. Each friend has a face icon and name, and the winner is highlighted with smooth animations and a glowing dice card, creating a playful and engaging experience. Perfect for games, deciding turns, or adding a little excitement with friends or family. The app is **mobile-friendly, fully responsive**, and features a stylish **gradient background** that looks great on any device.
+
+This app is built with **React** and **Vite** for lightning-fast performance, uses **CSS animations** for face pop and winner glow effects, and is designed to be **easy to customize**. You can easily add more friends by updating the `friends` array in `App.jsx` and adding corresponding images in `public/faces/`. The dice favicon and social sharing images are fully customizable, making it perfect for personal projects or sharing with your community.
+
+Key features include: a clickable **ROLL 🎲** button to pick a friend, smooth **face pop animation** for the winner, a subtle glowing effect behind the winner card, **responsive design** for mobile and desktop, and a visually appealing **friends list** with faces and names. The app uses a simple, clean structure: static assets in `public/`, main React component in `App.jsx`, styling in `App.css`, and `main.jsx` as the entry point. The `package.json` manages dependencies and scripts, ensuring the app is easy to run and maintain.
+
+To get started, clone the repository with `git clone https://github.com/yourusername/random-picker.git`, navigate to the project folder with `cd random-picker`, install dependencies using `npm install`, and start the development server with `npm run dev`. Open your browser at [http://localhost:5174](http://localhost:5174) and enjoy the interactive experience. The winner’s card will **pop and glow**, making every selection exciting, and the friends list at the bottom shows all participants clearly with face icons.
+
