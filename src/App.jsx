@@ -4,10 +4,10 @@ import './App.css'
 function App() {
   
   const friends = [
-    { name: 'Vigan', face: '/faces/vigan.jpeg' },
-    { name: 'Eris', face: '/faces/eris.jpeg' },
-    { name: 'Blend', face: '/faces/blend.jpeg' },
-    { name: 'Bardh', face: '/faces/bardh.jpeg' }
+    { name: 'Vigan', face: 'https://i.ibb.co/JFpmcMcm/vigan.jpg' },
+    { name: 'Eris', face: 'https://i.ibb.co/Zzcf2yV0/eris.jpg' },
+    { name: 'Blend', face: 'https://i.ibb.co/cKD5FcsB/blend.jpg' },
+    { name: 'Bardh', face: 'https://i.ibb.co/Q7Ctf65N/bardh.jpg' }
   ]
 
   const [displayedFriend, setDisplayedFriend] = useState({ name: '?', face: '' })
