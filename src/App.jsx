@@ -1,13 +1,17 @@
 import { useState } from 'react'
 import './App.css'
+import vigan from './assets/faces/vigan.jpeg'
+import eris from './assets/faces/eris.jpeg'
+import blend from './assets/faces/blend.jpeg'
+import bardh from './assets/faces/bardh.jpeg'
 
 function App() {
   
   const friends = [
-    { name: 'Vigan', face: 'https://i.ibb.co/JFpmcMcm/vigan.jpg' },
-    { name: 'Eris', face: 'https://i.ibb.co/Zzcf2yV0/eris.jpg' },
-    { name: 'Blend', face: 'https://i.ibb.co/cKD5FcsB/blend.jpg' },
-    { name: 'Bardh', face: 'https://i.ibb.co/Q7Ctf65N/bardh.jpg' }
+    { name: 'Vigan', face: vigan },
+    { name: 'Eris', face: eris },
+    { name: 'Blend', face: blend },
+    { name: 'Bardh', face: bardh }
   ]
 
   const [displayedFriend, setDisplayedFriend] = useState({ name: '?', face: '' })
